@@ -8,6 +8,9 @@
   the MIT License stated in the file.
 - Everything else, including the RNDISaurus app, is proprietary to N4H4 and is not
   published. The RNDISaurus name and icon are not licensed for use by other products.
+  The images in `.github/assets/` are published for the README but remain proprietary;
+  the App Store badge among them is Apple's artwork, used under Apple's marketing
+  guidelines.
 
 ## Third-party notices
 
