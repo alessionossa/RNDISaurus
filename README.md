@@ -2,18 +2,24 @@
 
 # RNDISaurus — Android USB tethering for Mac
 
-*RNDISaurus* 🦖 is a native RNDIS driver for Mac. Plug in your Android phone, turn on USB
-tethering, and you're online.
+*RNDISaurus* 🦖 is a native RNDIS driver that makes Android USB tethering work on macOS,
+on Apple silicon and Intel Macs. Plug in your Android phone, turn on USB tethering, and
+you're online: no kernel extension, no Reduced Security, no Terminal. A modern HoRNDIS
+alternative, built with DriverKit and sold on the Mac App Store.
 
 <p>
   <a href="https://apps.apple.com/us/app/rndisaurus-usb-tethering/id6808648740"><img src=".github/assets/badge-download-mac.svg" height="44" alt="Download on the Mac App Store"></a>
 </p>
 
-Setup, supported devices and support: [rndisaurus.nossa.me](https://rndisaurus.nossa.me).
-
 Many Android phones tether over USB only with RNDIS, and macOS has no driver for it.
 iPhones and phones that tether with CDC-NCM, like recent Google Pixels, work without
 RNDISaurus, and the app tells you when that's the case.
+
+On [rndisaurus.nossa.me](https://rndisaurus.nossa.me):
+[why Android USB tethering doesn't work on a Mac](https://rndisaurus.nossa.me/android-usb-tethering-mac/),
+[switching from HoRNDIS](https://rndisaurus.nossa.me/horndis/),
+[supported phones](https://rndisaurus.nossa.me/#devices) and
+[support](https://rndisaurus.nossa.me/support/).
 
 <p align="center">
   <img src=".github/assets/app-window.png" width="700" alt="The RNDISaurus window showing a connected phone">
@@ -26,7 +32,7 @@ Available on the
 
 ## Requirements
 
-- macOS 14 or later (Apple silicon or Intel).
+- macOS 14 Sonoma or later, on Apple silicon or Intel.
 - An RNDIS device with USB tethering turned on.
 - Supported interface classes are 224/1/3, 2/2/255 and 239/4/1; non-composite 224/0/0
   devices are unsupported.
@@ -36,7 +42,8 @@ Available on the
 ## Driver and security
 
 - **Native:** a DriverKit driver extension, which runs outside the kernel. The phone
-  appears in System Settings like an Ethernet adapter.
+  appears in System Settings as a real Ethernet adapter, not a virtual interface, with no
+  privileged helper or virtual machine in between.
 - **Security stays on:** no kernel extension, no Reduced Security, no Terminal commands.
   System Integrity Protection stays on, and nothing runs in the kernel or as root.
 - **Nothing left running:** the driver starts when you plug in your phone and stops when
