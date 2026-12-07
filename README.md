@@ -6,7 +6,7 @@
 tethering, and you're online.
 
 <p>
-  <a href="https://apps.apple.com/us/app/rndisaurus-usb-tethering/id6808648740"><img src=".github/assets/badge-preorder-mac.svg" height="44" alt="Pre-order on the Mac App Store"></a>
+  <a href="https://apps.apple.com/us/app/rndisaurus-usb-tethering/id6808648740"><img src=".github/assets/badge-download-mac.svg" height="44" alt="Download on the Mac App Store"></a>
 </p>
 
 Setup, supported devices and support: [rndisaurus.nossa.me](https://rndisaurus.nossa.me).
@@ -21,9 +21,8 @@ RNDISaurus, and the app tells you when that's the case.
 
 ## Status
 
-Available for pre-order on the
-[Mac App Store](https://apps.apple.com/us/app/rndisaurus-usb-tethering/id6808648740),
-with a [public beta](https://testflight.apple.com/join/xFjUzdEw) on TestFlight.
+Available on the
+[Mac App Store](https://apps.apple.com/us/app/rndisaurus-usb-tethering/id6808648740).
 
 ## Requirements
 
