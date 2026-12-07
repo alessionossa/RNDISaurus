@@ -45,7 +45,8 @@ Available on the
   appears in System Settings as a real Ethernet adapter, not a virtual interface, with no
   privileged helper or virtual machine in between.
 - **Security stays on:** no kernel extension, no Reduced Security, no Terminal commands.
-  System Integrity Protection stays on, and nothing runs in the kernel or as root.
+  System Integrity Protection stays on, nothing runs in the kernel or as root, and the app
+  runs in Apple's App Sandbox.
 - **Nothing left running:** the driver starts when you plug in your phone and stops when
   you unplug it. The app doesn't need to stay open.
 
